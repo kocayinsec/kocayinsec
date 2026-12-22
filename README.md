@@ -40,4 +40,4 @@ Burp Suite, Nmap, Nuclei and ffuf for security practice; MCP and n8n for automat
 
 ---
 
-[curvedfor.com](https://curvedfor.com)
+[hexsta.sh](https://hexsta.sh/)
